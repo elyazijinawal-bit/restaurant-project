@@ -1,0 +1,136 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Home</title> 
+     
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+
+.hero {
+    position: relative;
+    height: 100vh;
+    background-image: url('imageshero.webp'); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #f3f57f;
+    font-style: oblique;
+}
+.hero-content h1 {
+    font-size: 70px;
+    margin-bottom: 15px;
+    color: #f3f57f;
+    font-style:inherit;
+}
+
+.hero-content p {
+    font-size: 24px;
+    color: aliceblue;
+    font-style: italic;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgba(0,0,0,0.8);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+header .logo img {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(227, 241, 198);
+}
+nav a:hover{
+    color: #f3b155;
+
+}
+nav ul li a.active,
+nav ul li a:hover {
+    border-bottom: 2px solid #fff;
+}
+  
+    </style>
+</head> 
+<body>
+    <header>
+        <div class="logo">
+          <img src="Logo.png" alt="Logo">
+        </div>
+        <nav> 
+            <ul> 
+             <li><a href="home.html">Home</a></li> 
+             <li><a href="Menu.html">Menu</a></li> 
+             <li> 
+              <a href="About Us.html">About Us</a> 
+               </li> 
+                <li><a href="Contact.html">Contact</a></li> 
+                <li><a href="reservation.html">Réservations</a></li> 
+            </ul> 
+        </nav> 
+    </header>
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        
+      <h2>bienvenus a restaurant</h2>
+      <h1>nawal</h1> 
+      <p>Des saveurs distinctives et une expérience inoubliable</p>
+    </div>
+  </section>
+</body>

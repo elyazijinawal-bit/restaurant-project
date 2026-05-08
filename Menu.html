@@ -1,0 +1,527 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Home</title> 
+  
+    <style>
+
+      header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+}
+.logo img {
+  width: 60px;        
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;  
+  border: 2px solid #ccc; 
+}
+
+.menu-nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+
+
+.menu-nav li {
+  position: relative;
+  text-align: center;
+}
+
+.menu-nav a {
+  font-size: 32px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.menu-nav a:hover {
+  transform: scale(1.2);
+}
+
+
+.label {
+  display: none;
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  font-size: 14px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.menu-nav li:hover .label {
+  display: block;
+}
+
+
+.sidebar {
+  width: 200px;
+  background-color: #f4f4f4;
+  padding: 20px;
+  position: sticky;
+  top: 100px; 
+  height: 100vh;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.sidebar a:hover {
+  color: #cc0000;
+}
+
+
+.menu-content {
+  flex: 1;
+  padding: 20px;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgba(0,0,0,0.8);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+header .logo img {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(240, 255, 130);
+}
+nav a:hover{
+    color: #f8a735;
+
+}
+nav ul li a.active,
+nav ul li a:hover {
+    border-bottom: 2px solid #fff;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #bd8d69;
+  color: #333;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+
+.menu-category {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.menu-category h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #c0392b;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  width: 240px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px 0 5px;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+  margin: 0 10px 10px;
+}
+
+.card span {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: #e74c3c;
+  margin-bottom: 15px;
+}
+
+.menu-nav {
+  position: fixed;
+  top: 100px; 
+  left: 0;
+  width: 60px;
+  background-color: #f2f2f2;
+  padding-top: 10px;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+.menu-nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-nav ul li {
+  margin: 10px 0;
+  text-align: center;
+}
+
+.menu-nav ul li a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+.menu-nav ul li a:hover {
+  background-color: #ddd;
+  color: #000;
+  border-radius: 5px;
+}
+
+
+section {
+  margin-left: 80px; 
+  padding: 20px;
+}
+
+    </style>
+</head> 
+<body>
+    <header>
+        <div class="logo">
+          <img src="Logo.png" alt="Logo">
+        </div>
+        <nav> 
+            <ul> 
+             <li><a href="home.html">Home</a></li> 
+             <li><a href="Menu.html">Menu</a></li> 
+             <li> 
+              <a href="About Us.html">About Us</a> 
+               </li> 
+                <li><a href="Contact.html">Contact</a></li> 
+                <li><a href="Reservations.html">Réservations</a></li> 
+            </ul> 
+        </nav> 
+    </header>
+
+  <div class="menu-nav">
+  <ul>
+    <li class="dropdown">
+      <a href="#entrees">🥗</a>
+      <span class="label">salades</span>
+    </li>
+    <li class="dropdown">
+      <a href="#plats">🍛</a>
+      <span class="label">Plats</span>
+    </li>
+    <li class="dropdown">
+      <a href="#desserts">🍰</a>
+      <span class="label">Desserts</span>
+    </li>
+    <li class="dropdown">
+      <a href="#boissons">🍹</a>
+      <span class="label">Boissons</span>
+    </li>
+  </ul>
+</div>
+
+
+   
+  <!-- 🥗 Salades -->
+   <section id="entrees">
+  
+  <section class="menu-category" id="salades">
+    <h2>🥗 Salades</h2>
+    <div class="card-container">
+
+      <div class="card">
+        <img src="saladem.jpg" alt="Salade marocaine">
+        <h3>Salade marocaine</h3>
+        <p>Légumes frais avec épices marocaines</p>
+        <span>25 DH</span>
+      </div>
+
+      <div class="card">
+        <img src="saladec.webp" alt="Salade César">
+        <h3>Salade César</h3>
+        <p>Poulet grillé, laitue, sauce César</p>
+        <span>35 DH</span>
+      </div>
+      <div class="card">
+  <img src="Taboulé.avif" alt="Taboulé">
+  <h3>Taboulé</h3>
+  <p>Boulgour, persil, tomates, citron</p>
+  <span>28 DH</span>
+</div>
+
+<div class="card">
+  <img src="salade-nicoise.webp" alt="Salade niçoise">
+  <h3>Salade niçoise</h3>
+  <p>Thon, œufs, olives, tomates, haricots verts</p>
+  <span>40 DH</span>
+</div>
+
+<div class="card">
+  <img src="saladeital.webp" alt="Salade italienne">
+  <h3>Salade italienne</h3>
+  <p>Tomates, mozzarella, basilic</p>
+  <span>35 DH</span>
+</div>
+
+<div class="card">
+  <img src="saladefruit.jpg" alt="Salade fruitée">
+  <h3>Salade fruitée</h3>
+  <p>Fruits frais de saison, miel, menthe</p>
+  <span>30 DH</span>
+</div>
+
+
+    </div>
+  </section>
+   </section>
+
+  <!-- 🍛 Plats Principaux -->
+   <section id="plats">
+
+  <section class="menu-category" id="plats">
+    <h2>🍛 Plats Principaux</h2>
+    <div class="card-container">
+
+      <div class="card">
+        <img src="tagine.jpeg" alt="Tajine d'agneau">
+        <h3>Tajine d’agneau</h3>
+        <p>Agneau, pruneaux, épices marocaines</p>
+        <span>70 DH</span>
+      </div>
+
+      <div class="card">
+        <img src="couscous.avif" alt="Couscous légumes">
+        <h3>Couscous légumes</h3>
+        <p>Semoule, légumes de saison, bouillon</p>
+        <span>55 DH</span>
+      </div>
+
+      <div class="card">
+  <img src="poulet.jpg" alt="Poulet au citron">
+  <h3>Poulet au citron</h3>
+  <p>Poulet confit, citron confit et olives</p>
+  <span>65 DH</span>
+</div>
+
+<div class="card">
+  <img src="poisson.jpg" alt="Poisson grillé">
+  <h3>Poisson grillé</h3>
+  <p>Filet de dorade mariné aux herbes</p>
+  <span>75 DH</span>
+</div>
+
+<div class="card">
+  <img src="pastilla.jpeg" alt="Pastilla au poulet">
+  <h3>Pastilla au poulet</h3>
+  <p>Feuilles de brick, amandes, cannelle, poulet</p>
+  <span>60 DH</span>
+</div>
+<div class="card">
+  <img src="taginekf.jpg" alt="Tajine de kefta">
+  <h3>Tajine de kefta</h3>
+  <p>Boulettes de viande, œuf, tomate</p>
+  <span>55 DH</span>
+</div>
+
+
+    </div>
+  </section>
+   </section>
+  <!-- 🍰 Desserts -->
+   <section id="desserts">
+  
+  <section class="menu-category" id="desserts">
+    <h2>🍰 Desserts</h2>
+    <div class="card-container">
+
+      <div class="card">
+        <img src="basbousa.webp" alt="Basboussa">
+        <h3>Basboussa</h3>
+        <p>Semoule, miel, noix de coco</p>
+        <span>15 DH</span>
+      </div>
+
+      <div class="card">
+        <img src="millefeuille.jpeg" alt="Mille-feuille">
+        <h3>Mille-feuille</h3>
+        <p>Crème légère entre couches feuilletées</p>
+        <span>18 DH</span>
+      </div>
+
+      <div class="card">
+  <img src="moh.jpg" alt="Mhalabia">
+  <h3>Mhalabia</h3>
+  <p>Crème libanaise parfumée à la fleur d’oranger</p>
+  <span>14 DH</span>
+</div>
+
+<div class="card">
+  <img src="citron.jpg" alt="Tarte au citron">
+  <h3>Tarte au citron</h3>
+  <p>Pâte sablée, crème citron et meringue</p>
+  <span>20 DH</span>
+</div>
+<div class="card">
+  <img src="caramel.jpg" alt="Flan au caramel">
+  <h3>Flan au caramel</h3>
+  <p>Crème aux œufs nappée de caramel</p>
+  <span>15 DH</span>
+</div>
+
+<div class="card">
+  <img src="moussechocolat.jpeg" alt="Mousse au chocolat">
+  <h3>Mousse au chocolat</h3>
+  <p>Chocolat noir fondant, crème légère</p>
+  <span>22 DH</span>
+</div>
+
+
+    </div>
+  </section>
+   </section>
+
+  <!-- 🍹 Boissons Fraîches -->
+   <section id="boissons">
+ 
+  <section class="menu-category" id="boissons">
+    <h2>🍹 Boissons Fraîches</h2>
+    <div class="card-container">
+
+      <div class="card">
+        <img src="jus-fraise.jpg" alt="Jus de fraise">
+        <h3>Jus de fraise</h3>
+        <p>Fraises fraîches glacées</p>
+        <span>20 DH</span>
+      </div>
+
+      <div class="card">
+        <img src="mojito.webp" alt="Mojito">
+        <h3>Mojito</h3>
+        <p>Citron, menthe, glace</p>
+        <span>22 DH</span>
+      </div>
+
+      <div class="card">
+  <img src="juseorg.webp" alt="Jus d'orange">
+  <h3>Jus d’orange frais</h3>
+  <p>100% pressé à la demande</p>
+  <span>18 DH</span>
+</div>
+
+<div class="card">
+  <img src="strom.jpeg" alt="Citronnade">
+  <h3>Citronnade maison</h3>
+  <p>Citron frais, menthe et sucre léger</p>
+  <span>16 DH</span>
+</div>
+
+<div class="card">
+  <img src="theg.jpg" alt="Thé glacé">
+  <h3>Thé glacé</h3>
+  <p>Thé vert à la menthe glacé</p>
+  <span>17 DH</span>
+</div>
+<div class="card">
+  <img src="board.avif" alt="Noss Noss">
+  <h3>Noss Noss</h3>
+  <p>Mélange de café et lait marocain</p>
+  <span>13 DH</span>
+</div>
+
+<div class="card">
+  <img src="soda.jpg" alt="Boisson gazeuse">
+  <h3>Soda</h3>
+  <p>Coca, Fanta, Sprite</p>
+  <span>10 DH</span>
+</div>
+
+<div class="card">
+  <img src="Smoo.jpg" alt="Jus de mangue">
+  <h3>Jus de mangue</h3>
+  <p>Mangue fraîche mixée à la minute</p>
+  <span>19 DH</span>
+</div>
+
+    </div>
+  </section>
+   </section>
+</body>
+</html>

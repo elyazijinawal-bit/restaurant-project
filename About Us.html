@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us - Restaurant Nawal</title>
+    
+    <style>
+        
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgba(0,0,0,0.8);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+header .logo img {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(227, 241, 198);
+}
+nav a:hover{
+    color: #f3b155;
+
+}
+nav ul li a.active,
+nav ul li a:hover {
+    border-bottom: 2px solid #fff;
+}
+
+.about-section {
+    position: relative;
+    background: url('imageshero.webp') center/cover no-repeat;
+    padding: 120px 40px 40px 40px; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 1;
+}
+
+
+.about-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+}
+.about-text {
+    flex: 1;
+}
+
+.about-text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.reserve-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #f86e0c;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.reserve-btn:hover {
+    background-color: #fba356;
+    transform: scale(1.05);
+}
+
+
+.about-map {
+    flex: 1;
+}
+
+.about-map iframe {
+    border-radius: 8px;
+}
+
+
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Logo.png" alt="Restaurant Nawal Logo">
+    </div>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="about-section">
+    
+    <div class="overlay"></div>
+
+    <div class="about-content">
+        
+        <div class="about-text">
+            <h1>About Our Restaurant</h1>
+            <p>
+                Welcome to Restaurant Nawal! We serve delicious meals made with fresh ingredients 
+                and a passion for flavor. Our mission is to provide a warm atmosphere where every 
+                guest feels at home.
+            </p>
+            <p>
+                Whether you're here for a family dinner, a romantic evening, or just to enjoy 
+                a cup of tea with mint, we promise you an unforgettable experience.
+            </p>
+            <a href="reservation.html" class="reserve-btn">Reserve Now</a>
+        </div>
+
+        
+        <div class="about-map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26589.73497871083!2d-7.5475325857688125!3d33.586699694616144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7cb494c8f1623%3A0x6af15128dd009a63!2sSidi%20Moumen%2C%20Casablanca!5e0!3m2!1sfr!2sma!4v1776631416804!5m2!1sfr!2sma" 
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
+

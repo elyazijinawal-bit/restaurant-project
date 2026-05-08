@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant Nawal</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+   background: url('imageshero.webp') center/cover no-repeat;
+  padding-top: 80px;
+}
+
+/* ===== HEADER ===== */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: #f0ff82;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #f8a735;
+}
+
+.active {
+  border-bottom: 2px solid white;
+}
+
+/* ===== HERO ===== */
+.hero {
+  text-align: center;
+  padding: 60px;
+  color: white;
+  background: rgba(0,0,0,0.4);
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  padding: 40px;
+  background: #1b1b1b;
+  color: white;
+}
+
+.contact-box {
+  background: #2c2c2c;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #333;
+  color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+        <div class="logo">
+          <img src="Logo.png" alt="Logo">
+        </div>
+        <nav> 
+            <ul> 
+             <li><a href="home.html">Home</a></li> 
+             <li><a href="Menu.html">Menu</a></li> 
+             <li> <a href="About Us.html">About Us</a> </li> 
+                <li><a href="Contact.html">Contact</a></li> 
+                <li><a href="reservation.html">Réservations</a></li> 
+            </ul> 
+        </nav> 
+    </header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <h1>Restaurant Nawal</h1>
+  <p>Bienvenue chez nous 🍽️</p>
+</section>
+
+
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+  <h2 style="text-align:center;">📞 Contact</h2>
+
+  <div class="contact-container">
+
+    <div class="contact-box">
+      <p><strong>Phone:</strong> +212 600 123 456</p>
+      <p><strong>Email:</strong> contact@nawal.com</p>
+    </div>
+
+    <div class="contact-box">
+      <p><strong>Address:</strong> Casablanca, Morocco</p>
+      <p><strong>Open:</strong> 7/7 - 10h à 23h</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>© 2025 Restaurant Nawal</p>
+</footer>
+
+</body>
+</html>
